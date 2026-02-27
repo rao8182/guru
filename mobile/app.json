@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Cattle Shorts",
+    "slug": "cattle-shorts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
